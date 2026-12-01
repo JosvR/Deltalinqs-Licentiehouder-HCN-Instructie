@@ -19,12 +19,12 @@
       "prompt": "Welke eigenschappen en gevaren horen bij HCN? Vink alle juiste uitspraken aan.",
       "options": [
         "De stof zelf is brandbaar.",
-        "Het gas of de damp kan met lucht een explosief mengsel vormen.",
-        "De stof heeft een geur die mensen soms kunnen waarnemen.",
-        "De stof kan door inademing in je lichaam komen.",
-        "De stof kan bij huidcontact in relevante mate via de huid in je lichaam komen.",
-        "De stof kan diepe chemische brandwonden veroorzaken waarbij de pijn pas uren later begint.",
-        "De stof bindt aan hemoglobine en belemmert zo het zuurstoftransport in het bloed."
+        "Kan met lucht een explosief mengsel vormen.",
+        "Je kunt de stof soms ruiken.",
+        "Kan door inademing in je lichaam komen.",
+        "Kan in gevaarlijke hoeveelheden via de huid worden opgenomen.",
+        "Kan diepe brandwonden veroorzaken waarbij de pijn pas uren later begint.",
+        "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren."
       ],
       "correct": [
         0,
@@ -41,9 +41,9 @@
       "type": "single",
       "prompt": "Welk verschil tussen CO en HCN klopt?",
       "options": [
-        "Beide werken uitsluitend door zuurstof uit de omgevingslucht te verdringen.",
-        "CO belemmert zuurstoftransport in het bloed. HCN belemmert het gebruik van zuurstof in de cellen.",
-        "CO blokkeert zuurstofgebruik in cellen. HCN vermindert alleen het zuurstoftransport in bloed."
+        "Beide stoffen verdringen zuurstof in de omgevingslucht, waardoor de hoeveelheid zuurstof bij het inademen daalt.",
+        "CO remt zuurstoftransport in het bloed. HCN remt zuurstofgebruik in cellen.",
+        "CO remt zuurstofgebruik in cellen. HCN belemmert zuurstoftransport in het bloed."
       ],
       "correct": [
         1
@@ -56,9 +56,9 @@
       "type": "single",
       "prompt": "Een collega ruikt geen bittere amandelen. Wat weet je daardoor?",
       "options": [
-        "Dat er geen HCN aanwezig kan zijn.",
-        "Dat de HCN-concentratie onder de grenswaarde ligt.",
-        "Niets over de aanwezigheid van HCN."
+        "Dat je HCN als mogelijke oorzaak kunt uitsluiten.",
+        "Dat de concentratie onder de grenswaarde ligt.",
+        "Dat je uit het ontbreken van de geur geen conclusie kunt trekken over de aanwezigheid van HCN."
       ],
       "correct": [
         2
@@ -71,10 +71,10 @@
       "type": "multi",
       "prompt": "Iemand komt met natte, mogelijk met HCN besmette kleding uit de gevarenzone. Welke twee acties passen vanaf een veilige plek?",
       "options": [
-        "Onbeschermd helpen de kleding uit te trekken.",
-        "Direct medische hulp inschakelen en HCN melden.",
-        "Besmetting volgens het noodprotocol laten behandelen met passende bescherming.",
-        "Mond-op-mondbeademing geven als de ademhaling stopt."
+        "De natte kleding meteen uittrekken zonder handschoenen, zolang je de buitenkant maar niet aanraakt.",
+        "Medische hulp inschakelen en HCN melden.",
+        "Met passende bescherming het noodprotocol voor besmetting volgen.",
+        "Bij ademstilstand mond-op-mondbeademing geven zodra de persoon buiten de gevarenzone is."
       ],
       "correct": [
         1,
@@ -88,9 +88,9 @@
       "type": "single",
       "prompt": "Wie bepaalt bij de voorbereiding welke bescherming voor jouw HCN-werk nodig is?",
       "options": [
-        "De vergunningverstrekker volgens de lokale werkafspraken en de risicoanalyse.",
-        "De collega met de meeste ervaring, op basis van geur.",
-        "Je kiest zelf op basis van hoe lang je de zone in gaat."
+        "De vergunningverstrekker, op basis van de risicoanalyse.",
+        "De medewerker die het werk uitvoert, op basis van eerdere klussen aan vergelijkbare installaties.",
+        "De ploeg kiest samen vooral op basis van de geplande verblijfsduur in de zone."
       ],
       "correct": [
         0
@@ -103,9 +103,9 @@
       "type": "single",
       "prompt": "In een leiding zit HCN in een waterige oplossing. Welke aanname is juist voordat je de leiding opent?",
       "options": [
-        "Omdat het opgelost is, kan het niet in de lucht terechtkomen.",
+        "De oplossing houdt het HCN vast zolang het product niet actief wordt verwarmd.",
         "Ook uit een waterige oplossing kan HCN vrijkomen.",
-        "Alleen contact met de oplossing is relevant. De lucht is altijd veilig."
+        "Bij een waterige oplossing is alleen huidcontact relevant. Meten in de lucht is daarom overbodig."
       ],
       "correct": [
         1
@@ -118,9 +118,9 @@
       "type": "single",
       "prompt": "Je persoonlijke HCN-detector gaat af. Waarvoor gebruik je het voorgeschreven vluchtmiddel?",
       "options": [
-        "Om het lek op korte afstand te zoeken.",
-        "Om in de zone te blijven totdat de meter weer nul aangeeft.",
-        "Om direct te vluchten volgens de locatie-instructie."
+        "Om vlak bij het vermoedelijke lek te meten.",
+        "Om even te blijven tot het alarm stopt.",
+        "Om onmiddellijk de gevarenzone te verlaten via de route uit de locatie-instructie."
       ],
       "correct": [
         2
@@ -133,9 +133,9 @@
       "type": "order",
       "prompt": "Tijdens werk in de HCN-zone krijg je een persoonlijk alarm. Zet de stappen in volgorde, van het alarm tot de beslissing over werkhervatting.",
       "options": [
-        "Wacht op vrijgave volgens de locatieprocedure voordat je het werk hervat.",
-        "Gebruik direct het voorgeschreven vluchtmiddel en verlaat de gevarenzone.",
-        "Meld het HCN-alarm bij de controlekamer vanaf de aangewezen veilige plek."
+        "Hervat werk alleen na vrijgave volgens de locatieprocedure.",
+        "Gebruik het voorgeschreven vluchtmiddel en verlaat direct de zone.",
+        "Meld het alarm bij de controlekamer vanaf de veilige plek."
       ],
       "correct": [
         1,

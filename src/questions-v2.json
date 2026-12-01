@@ -1,0 +1,134 @@
+[
+  {
+    "type": "multi",
+    "prompt": "Welke eigenschappen en gevaren horen bij HCN? Vink alle juiste uitspraken aan.",
+    "options": [
+      "De stof zelf is brandbaar.",
+      "Het gas of de damp kan met lucht een explosief mengsel vormen.",
+      "De stof heeft een geur die mensen soms kunnen waarnemen.",
+      "De stof kan door inademing in je lichaam komen.",
+      "De stof kan bij huidcontact in relevante mate via de huid in je lichaam komen.",
+      "De stof kan diepe chemische brandwonden veroorzaken waarbij de pijn pas uren later begint.",
+      "De stof bindt aan hemoglobine en belemmert zo het zuurstoftransport in het bloed."
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "feedback": "HCN is brandbaar en de damp kan met lucht een explosief mengsel vormen. HCN kan via inademing en via de huid worden opgenomen. Sommige mensen ruiken bittere amandelen. Geur is geen betrouwbare waarschuwing. HCN belemmert het gebruik van zuurstof in de cellen.",
+    "id": 1,
+    "level": "Basis"
+  },
+  {
+    "type": "single",
+    "prompt": "Welk verschil tussen CO en HCN klopt?",
+    "options": [
+      "Beide werken uitsluitend door zuurstof uit de omgevingslucht te verdringen.",
+      "CO belemmert zuurstoftransport in het bloed. HCN belemmert het gebruik van zuurstof in de cellen.",
+      "CO blokkeert zuurstofgebruik in cellen. HCN vermindert alleen het zuurstoftransport in bloed."
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": "Bij CO vermindert het transport van zuurstof via hemoglobine. HCN verstoort de celademhaling. Beide kunnen snel ernstig letsel geven.",
+    "id": 2,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Een collega ruikt geen bittere amandelen. Wat weet je daardoor?",
+    "options": [
+      "Dat er geen HCN aanwezig kan zijn.",
+      "Dat de HCN-concentratie onder de grenswaarde ligt.",
+      "Niets over de aanwezigheid van HCN."
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": "Sommige mensen kunnen de amandelgeur van HCN niet waarnemen. Geur is geen veilige detectiemethode.",
+    "id": 3,
+    "level": "Basis"
+  },
+  {
+    "type": "multi",
+    "prompt": "Iemand komt met natte, mogelijk met HCN besmette kleding uit de gevarenzone. Welke twee acties passen vanaf een veilige plek?",
+    "options": [
+      "Onbeschermd helpen de kleding uit te trekken.",
+      "Direct medische hulp inschakelen en HCN melden.",
+      "Besmetting volgens het noodprotocol laten behandelen met passende bescherming.",
+      "Mond-op-mondbeademing geven als de ademhaling stopt."
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "feedback": "Vloeistof op kleding of huid kan ook hulpverleners blootstellen. Volg het noodprotocol. Gebruik geen mond-op-mondbeademing.",
+    "id": 4,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Wie bepaalt bij de voorbereiding welke bescherming voor jouw HCN-werk nodig is?",
+    "options": [
+      "De vergunningverstrekker volgens de lokale werkafspraken en de risicoanalyse.",
+      "De collega met de meeste ervaring, op basis van geur.",
+      "Je kiest zelf op basis van hoe lang je de zone in gaat."
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": "Controleer de vergunning, de HCN-detector en het vluchtmiddel. Huidbescherming en ademlucht hangen af van de taak en de lokale risicoanalyse.",
+    "id": 5,
+    "level": "Basis"
+  },
+  {
+    "type": "single",
+    "prompt": "In een leiding zit HCN in een waterige oplossing. Welke aanname is juist voordat je de leiding opent?",
+    "options": [
+      "Omdat het opgelost is, kan het niet in de lucht terechtkomen.",
+      "Ook uit een waterige oplossing kan HCN vrijkomen.",
+      "Alleen contact met de oplossing is relevant. De lucht is altijd veilig."
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": "Opgelost HCN kan vrijkomen. Volg de werkvergunning en het veiligheidsinformatieblad voor de toepassing.",
+    "id": 6,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Je persoonlijke HCN-detector gaat af. Waarvoor gebruik je het voorgeschreven vluchtmiddel?",
+    "options": [
+      "Om het lek op korte afstand te zoeken.",
+      "Om in de zone te blijven totdat de meter weer nul aangeeft.",
+      "Om direct te vluchten volgens de locatie-instructie."
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": "Gebruik het voorgeschreven vluchtmiddel om weg te komen. Waarschuw de controlekamer en meld je op het lokaal aangewezen veilige punt.",
+    "id": 7,
+    "level": "Basis"
+  },
+  {
+    "type": "order",
+    "prompt": "Tijdens werk in de HCN-zone krijg je een persoonlijk alarm. Zet de stappen in volgorde, van het alarm tot de beslissing over werkhervatting.",
+    "options": [
+      "Wacht op vrijgave volgens de locatieprocedure voordat je het werk hervat.",
+      "Gebruik direct het voorgeschreven vluchtmiddel en verlaat de gevarenzone.",
+      "Meld het HCN-alarm bij de controlekamer vanaf de aangewezen veilige plek."
+    ],
+    "correct": [
+      1,
+      2,
+      0
+    ],
+    "feedback": "Verlaat de zone direct met het voorgeschreven vluchtmiddel. Meld op veilige afstand wat er is gebeurd en wacht op vrijgave.",
+    "id": 8,
+    "level": "Verdieping"
+  }
+]
