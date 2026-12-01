@@ -15,17 +15,25 @@
   ],
   "questions": [
     {
-      "type": "single",
-      "prompt": "Hoe kan HCN behalve door inademing ook in je lichaam komen?",
+      "type": "multi",
+      "prompt": "Welke eigenschappen en gevaren horen bij HCN? Vink alle juiste uitspraken aan.",
       "options": [
-        "Via de intacte huid.",
-        "Alleen via een open wond.",
-        "Alleen als je de stof eerst ruikt."
+        "De stof zelf is brandbaar.",
+        "Het gas of de damp kan met lucht een explosief mengsel vormen.",
+        "De stof heeft een geur die mensen soms kunnen waarnemen.",
+        "De stof kan door inademing in je lichaam komen.",
+        "De stof kan bij huidcontact in relevante mate via de huid in je lichaam komen.",
+        "De stof kan diepe chemische brandwonden veroorzaken waarbij de pijn pas uren later begint.",
+        "De stof bindt aan hemoglobine en belemmert zo het zuurstoftransport in het bloed."
       ],
       "correct": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
-      "feedback": "HCN kan via de intacte huid worden opgenomen. Draag de voorgeschreven huidbescherming.",
+      "feedback": "HCN is brandbaar en de damp kan met lucht een explosief mengsel vormen. HCN kan via inademing en via de huid worden opgenomen. Sommige mensen ruiken bittere amandelen. Geur is geen betrouwbare waarschuwing. HCN belemmert het gebruik van zuurstof in de cellen.",
       "id": 1,
       "level": "Basis"
     },
