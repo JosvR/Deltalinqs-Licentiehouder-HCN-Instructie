@@ -24,16 +24,20 @@
         "Kan door inademing in je lichaam komen.",
         "Kan in gevaarlijke hoeveelheden via de huid worden opgenomen.",
         "Kan diepe brandwonden veroorzaken waarbij de pijn pas uren later begint.",
-        "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren."
+        "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren.",
+        "HCN is zwaarder dan lucht.",
+        "HCN is even zwaar als lucht.",
+        "HCN is lichter dan lucht."
       ],
       "correct": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        9
       ],
-      "feedback": "HCN is brandbaar en de damp kan met lucht een explosief mengsel vormen. HCN kan via inademing en via de huid worden opgenomen. Sommige mensen ruiken bittere amandelen. Geur is geen betrouwbare waarschuwing. HCN belemmert het gebruik van zuurstof in de cellen.",
+      "feedback": "HCN is brandbaar en de damp kan met lucht een explosief mengsel vormen. HCN kan via inademing en via de huid worden opgenomen. Sommige mensen ruiken bittere amandelen. Geur is geen betrouwbare waarschuwing. HCN belemmert het gebruik van zuurstof in de cellen. HCN-damp is iets lichter dan lucht. Bij lucht = 1 is de relatieve dampdichtheid 0,94.",
       "id": 1,
       "level": "Basis"
     },
